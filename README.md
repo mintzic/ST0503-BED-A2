@@ -14,14 +14,14 @@ To begin using the Genshin Gacha Simulator, follow these simple steps:
    Start by cloning the project repository to your local machine using the following command:
 
    ```bash
-   git clone https://github.com/ST0503-BED/bed-ca2-godlykira.git
+   git clone https://github.com/mintzic/ST0503-BED-A2.git
    ```
 
 2. **Install dependencies:**
    Next, install the required dependencies using the following command:
 
    ```bash
-   cd bed-ca2-godlykira
+   cd ST0503-BED-A2
    npm install
    ```
 
@@ -53,7 +53,7 @@ To begin using the Genshin Gacha Simulator, follow these simple steps:
 
 ### Made with
 
-[![Made with Node.js](https://img.shields.io/badge/Node.js->=12-blue?logo=node.js&logoColor=white)](https://nodejs.org 'Go to Node.js homepage')
+[![Made with Node.js](https://img.shields.io/badge/Node.js->=12-blue?logo=node.js&logoColor=white)](https://nodejs.org "Go to Node.js homepage")
 
 ### Dependencies
 
